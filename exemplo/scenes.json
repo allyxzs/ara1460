@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "id": "S2-DEMO-01",
+      "sensor": "Sentinel-2-like",
+      "date": "2026-12-10",
+      "cloud_pct": 8,
+      "resolution_m": 10,
+      "bands": [
+        "blue",
+        "green",
+        "red",
+        "nir",
+        "swir"
+      ],
+      "note": "River delta, clear"
+    },
+    {
+      "id": "CB-DEMO-04",
+      "sensor": "CBERS-like",
+      "date": "2026-12-14",
+      "cloud_pct": 62,
+      "resolution_m": 20,
+      "bands": [
+        "blue",
+        "green",
+        "red",
+        "nir"
+      ],
+      "note": "Mostly cloudy"
+    }
+  ]
+}
